@@ -116,7 +116,7 @@ export default function HistoryPage() {
               href="/today"
               className="group px-6 py-3 bg-white/80 backdrop-blur-sm text-gray-700 rounded-2xl border border-gray-200/50 hover:border-purple-300/50 hover:shadow-lg hover:shadow-purple-100/50 transition-all duration-300 hover:scale-[1.02]"
             >
-              <span className="group-hover:text-purple-600 transition-colors">Today's Session</span>
+              <span className="group-hover:text-purple-600 transition-colors">Today&apos;s Session</span>
             </Link>
           </div>
         </div>
@@ -170,7 +170,7 @@ export default function HistoryPage() {
             <div className="text-center space-y-3 max-w-md">
               <h2 className="text-2xl font-light text-gray-700">Your evolution story begins today</h2>
               <p className="text-gray-500 leading-relaxed">
-                Each session you complete becomes a moment in your journey. A record of who you're becoming.
+                Each session you complete becomes a moment in your journey. A record of who you&apos;re becoming.
               </p>
             </div>
             <Link
@@ -186,7 +186,7 @@ export default function HistoryPage() {
             <div className="relative animate-slide-up" style={{ animationDelay: '100ms' }}>
               <div className={`absolute inset-0 bg-gradient-to-br ${dominantStyle.primary} ${dominantStyle.secondary} opacity-5 rounded-3xl blur-2xl`}></div>
               <div className={`relative bg-white/60 backdrop-blur-md p-10 rounded-3xl border border-white/50 ${dominantStyle.glow} shadow-xl text-center space-y-4`}>
-                <p className="text-sm uppercase tracking-[0.2em] text-gray-500 font-light">This Week's Emotional Center</p>
+                <p className="text-sm uppercase tracking-[0.2em] text-gray-500 font-light">This Week&apos;s Emotional Center</p>
 
                 {/* Emotion with glowing ring */}
                 <div className="relative inline-block">

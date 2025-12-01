@@ -59,7 +59,7 @@ export default function SignUpPage() {
 
       router.push('/onboarding')
       router.refresh()
-    } catch (error) {
+    } catch {
       setError('Something went wrong')
       setLoading(false)
     }

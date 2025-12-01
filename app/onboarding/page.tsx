@@ -65,7 +65,7 @@ export default function OnboardingPage() {
               <h1 className="text-5xl font-extralight text-gray-800 tracking-tight">
                 Choose 1–2 Identity Archetypes
               </h1>
-              <p className="text-lg text-gray-500 font-light">Select the ones that resonate with who you're becoming</p>
+              <p className="text-lg text-gray-500 font-light">Select the ones that resonate with who you&apos;re becoming</p>
             </div>
 
             <div className="grid grid-cols-2 gap-4">

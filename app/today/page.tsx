@@ -111,7 +111,7 @@ export default function TodayPage() {
 
         {/* Header with History Link */}
         <div className="flex justify-between items-center animate-fade-in">
-          <h1 className="text-4xl font-extralight text-gray-800 tracking-tight">Today's Session</h1>
+          <h1 className="text-4xl font-extralight text-gray-800 tracking-tight">Today&apos;s Session</h1>
           <Link
             href="/history"
             className="group px-6 py-3 bg-white/80 backdrop-blur-sm text-gray-700 rounded-2xl border border-gray-200/50 hover:border-purple-300/50 hover:shadow-lg hover:shadow-purple-100/50 transition-all duration-300 hover:scale-[1.02]"
@@ -201,7 +201,7 @@ export default function TodayPage() {
             </div>
 
             <div className="space-y-3">
-              <label className="text-sm text-gray-600 font-light">What's happening? (optional)</label>
+              <label className="text-sm text-gray-600 font-light">What&apos;s happening? (optional)</label>
               <input
                 type="text"
                 value={context}
@@ -236,7 +236,7 @@ export default function TodayPage() {
               <div className={`absolute inset-0 bg-gradient-to-br ${emotionStyle.primary} ${emotionStyle.secondary} opacity-5 rounded-3xl blur-2xl`}></div>
               <div className={`relative bg-white/70 backdrop-blur-md p-10 rounded-3xl border border-white/50 shadow-xl space-y-8 ${emotionStyle.bg}`}>
                 <div className="space-y-3">
-                  <p className="text-xs uppercase tracking-[0.2em] text-gray-500 font-light">Today's Focus</p>
+                  <p className="text-xs uppercase tracking-[0.2em] text-gray-500 font-light">Today&apos;s Focus</p>
                   <p className="text-3xl font-extralight text-gray-800 leading-relaxed">
                     {focus}
                   </p>
@@ -254,7 +254,7 @@ export default function TodayPage() {
               onClick={() => setStep(4)}
               className="w-full py-5 bg-gradient-to-r from-purple-500 to-blue-500 text-white rounded-2xl text-lg font-light hover:shadow-2xl hover:shadow-purple-200/50 transition-all duration-500 hover:scale-[1.02]"
             >
-              I'm Ready
+              I&apos;m Ready
             </button>
           </div>
         )}
