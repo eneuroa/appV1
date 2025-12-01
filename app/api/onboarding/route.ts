@@ -1,15 +1,11 @@
 import { NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
-import { getCurrentUser } from '@/lib/session'
+
+// Demo user ID for MVP - replace with real auth later
+const DEMO_USER_ID = 'demo-user-1'
 
 export async function POST(req: Request) {
   try {
-    const user = await getCurrentUser()
-
-    if (!user?.id) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-    }
-
     const body = await req.json()
     const {
       archetypes,
@@ -23,7 +19,7 @@ export async function POST(req: Request) {
       satisfaction?: number
     }
 
-    const userId = user.id
+    const userId = DEMO_USER_ID
 
     // 2. Upsert UserIdentity
     await prisma.userIdentity.upsert({

@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server'
 import OpenAI from 'openai'
-import { getCurrentUser } from '@/lib/session'
 
 const client = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY || '',
@@ -168,12 +167,6 @@ Return ONLY valid JSON with keys: narrative, strengths, insight, adjustment, ide
 
 export async function POST(req: Request) {
   try {
-    const user = await getCurrentUser()
-
-    if (!user?.id) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
-    }
-
     const body = await req.json()
     const { identityStatement, primaryDomain } = body
 
